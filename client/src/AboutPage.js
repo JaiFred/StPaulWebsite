@@ -10,17 +10,19 @@ import './AboutPage.scss'
 import PastorBrown from "./images/Pastor.webp"
 import Church from "./images/StPaulBaptistChurch.JPG"
 import ChurchPlaceholder from "./images/ChurchPicture.jpeg"
+import PastorHarvey from "./images/Rev Daniel Harvey, Jr..jpg"
 
 // Child Component of App.js
 
 function AboutPage(){
 
     // const PastorBullock = "https://st-paul-baptist-website-uploads.s3.amazonaws.com/Pastorpic.JPG"
-    const ChurchPlaceholder = "https://st-paul-baptist-website-uploads.s3.amazonaws.com/ChurchPicture.jpeg"
+    //const ChurchPlaceholder = "https://st-paul-baptist-website-uploads.s3.amazonaws.com/ChurchPicture.jpeg"
+    const PastorHarvey = "https://st-paul-baptist-website-uploads.s3.us-east-1.amazonaws.com/Rev+Daniel+Harvey%2C+Jr..jpg"
     // console.log({PastorBrown})
     return(
         <ParallaxBanner style={{ aspectRatio: 'auto' }}>
-            <ParallaxBannerLayer image={Church} speed={45} className="about-page-background-container" />
+            <ParallaxBannerLayer image={Church} speed={45} className="about-page-background-container"/>
                 <ParallaxBannerLayer className={'about-page-background'}>
                     <div className='about-page text-center'>
                         <h3 className='about'>About</h3>
@@ -44,18 +46,46 @@ function AboutPage(){
                                     <h5>Rev. Robert D. Brown<br />&<br /> Pastor Kim Bullock</h5>
                                 </li> */}
                                 <li>
-                                    <div className="pastor-picture church-picture" style={{ backgroundImage: `url(${ChurchPlaceholder})` }}></div>
-                                    <h5>St. Paul Baptist Church</h5>
+                                    <div className="pastor-picture church-picture" style={{ backgroundImage: `url(${PastorHarvey})` }}></div>
+                                    <h5>Rev. Daniel Harvey Jr.</h5>
                                 </li>
                             </ul>
                         </div>
                         <section>
-                            <h2 className='section-title our-mission-title'>Corinthians 12:12–20</h2>
-                            <p className='our-mission-message'><i>For just as the body is one and has many members, and all the members of the body, though many, are one body, so it is with Christ. For in one Spirit we were all baptized into one body—Jews or Greeks, slaves or free—and all were made to drink of one Spirit.
+                            <h2 className='section-title our-mission-title'>From My Heart to Yours</h2>
+                            <h3 className='section-subheading'>“Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ.”
+— Philippians 1:6 (KJV)</h3>
+                            <p className='our-mission-message'><i><b>My Dear St. Paul Baptist Church Family, </b>
 
-For the body does not consist of one member but of many. If the foot should say, “Because I am not a hand, I do not belong to the body,” that would not make it any less a part of the body. And if the ear should say, “Because I am not an eye, I do not belong to the body,” that would not make it any less a part of the body. If the whole body were an eye, where would be the sense of hearing? If the whole body were an ear, where would be the sense of smell? But as it is, God arranged the members in the body, each one of them, as he chose. If all were a single member, where would the body be? As it is, there are many parts, yet one body.
+What a blessing it is to finally be able to call you my church family!
 
+As I sit and reflect upon this moment in my life and ministry, my heart is filled with gratitude to God. Of all the places He could have led me, He chose to bring our paths together, and for that, I am truly thankful. I do not take this opportunity lightly, nor do I take for granted the privilege of being called to serve as your pastor.
+
+From the bottom of my heart, thank you for welcoming me and my family into yours. Your prayers, your kindness, your love, and your confidence in me mean more than words can adequately express.
+
+As we begin this journey together, I want you to know a little about my heart. I desire to be more than the person who stands behind the pulpit on Sunday mornings. I want to know you, hear your stories, celebrate your victories, share in your joys, and walk with you through life’s difficult moments. I want to laugh with you, cry with you, pray with you, and grow with you. I want to be a pastor who is present, approachable, compassionate, and committed to your spiritual well-being.
+
+I come to St. Paul not believing that I have all the answers, but knowing that we serve a God who does. I come with a willing heart, a listening ear, and a genuine desire to serve. I look forward not only to what I can pour into your lives, but also to what God will pour into my life through each of you.
+
+I recognize that I am stepping into a church with a rich history, precious memories, faithful servants, and generations of people who have sacrificed to make St. Paul what it is today. I honor those who have come before me, and I look forward to building upon the foundation they have faithfully laid.
+
+Church family, I cannot promise that every day of our journey will be easy, but I can promise to seek God’s face, remain faithful to His Word, pray for you, love you, and give my very best in serving you.
+
+All I ask is that you pray for me, be patient with me, grow with me, and allow us the opportunity to build meaningful relationships with one another. Remember, this is not simply my journey; this is our journey together.
+
+I am excited about the memories we will create, the lives we will touch, the souls we will reach, and the great things we will witness God do in and through St. Paul Baptist Church.
+
+As I begin this new chapter, please know that I come with a heart full of love and a spirit filled with expectation. I believe there is something beautiful about what God is bringing together in this season.
+
+St. Paul, thank you for making room in your hearts for me and my family. There is already room in our hearts for you.
+
+I love you, I appreciate you, and I count it both a blessing and an honor to call myself your pastor.
 </i></p>
+<p>With a grateful heart and genuine love,</p>
+<p><i><b>Rev. Daniel Dexter Harvey, Jr.
+</b></i></p>
+<p><b>Pastor-Elect</b></p>
+<p>St. Paul Baptist Church</p>
                         </section>
                         <section>
                             <h2 className='section-title prayer-request-title'>Prayer Request</h2>
