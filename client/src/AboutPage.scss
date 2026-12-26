@@ -177,17 +177,17 @@
         max-width: 400px;
         margin: 0px auto;
 
-        &::before {
-            content: '';
-            display: block;
-            position: absolute;
-            background: white;
-            height: 40%;
-            top: 30%;
-            box-shadow: 0 5px 10px #999;
-            width: 5000px; // An addition container would be needed to fix this!
-            left: -2000px; // same
-        }
+        // &::before {
+        //     content: '';
+        //     display: block;
+        //     position: absolute;
+        //     background: white;
+        //     height: 40%;
+        //     top: 30%;
+        //     box-shadow: 0 5px 10px #999;
+        //     width: 5000px; // An addition container would be needed to fix this!
+        //     left: -2000px; // same
+        // }
         
         .pastor-picture {
 
